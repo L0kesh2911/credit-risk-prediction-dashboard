@@ -1,0 +1,11 @@
+Metric,Value
+Total Customers,"149,999"
+Actual Defaults,"10,026"
+Predicted Defaults,"4,746"
+Model Accuracy,94.1%
+Average Risk Score,9
+High Risk Customers,"4,385"
+Critical Risk Customers,361
+Average Monthly Income,"$6,418"
+Average Debt Ratio,316.55
+Average Age,52

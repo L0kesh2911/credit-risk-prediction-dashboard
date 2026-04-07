@@ -1,0 +1,6 @@
+Metric,Value
+Accuracy,93.5
+Precision,71.2
+Recall,68.5
+F1 Score,69.8
+ROC AUC,86.0
